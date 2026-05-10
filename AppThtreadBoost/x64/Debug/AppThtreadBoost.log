@@ -1,0 +1,32 @@
+﻿  AppThtreadBoost.cpp
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(286,67): warning C4267: 'argument' : conversion de 'size_t' en 'int', perte possible de données
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(589,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F680' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(593,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F504' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(597,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F4F1' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(601,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F512' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(725,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F4E7' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(726,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F4DE' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(727,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F4CD' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\Server.h(728,1): warning C4566: le caractère représenté par le nom de caractère universel '\U0001F552' ne peut pas être représenté dans la page de codes actuelle (1252)
+  (compiler le fichier source 'AppThtreadBoost.cpp')
+  
+C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\AppThtreadBoost\AppThtreadBoost.cpp(95,19): warning C4267: '=' : conversion de 'size_t' en 'int', perte possible de données
+  AppThtreadBoost.vcxproj -> C:\Users\hp\Desktop\ziedapplication\appcppTHreading\AppThtreadBoost\x64\Debug\AppThtreadBoost.exe
+  'pwsh.exe' n'est pas reconnu en tant que commande interne
+  ou externe, un programme exécutable ou un fichier de commandes.
